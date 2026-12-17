@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpustakaan Polman Babel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#">
+      <span class="logo" aria-hidden="true">P</span>
+      <span><b>Perpustakaan Polman Babel</b><small>Politeknik Manufaktur Negeri Bangka Belitung</small></span>
+    </a>
+    <nav aria-label="Menu utama">
+      <ul>
+        <li><a href="#katalog">Katalog</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#jam">Jam layanan</a></li>
+        <li><a href="#sumber">E-resources</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <h1>Temukan referensi untuk praktik dan skripsimu.</h1>
+      <p>Cari buku teknik, jurnal, dan tugas akhir di koleksi perpustakaan kampus, lalu cek apakah bukunya tersedia di rak.</p>
+      <form class="cari" role="search" id="form-cari">
+        <label for="q" class="sr">Kata kunci</label>
+        <input id="q" type="search" placeholder="Judul, pengarang, atau topik, misalnya CNC" autocomplete="off">
+        <label for="kat" class="sr">Kategori</label>
+        <select id="kat">
+          <option value="">Semua kategori</option>
+          <option>Teknik Mesin</option>
+          <option>Elektronika</option>
+          <option>Manufaktur</option>
+          <option>Matematika</option>
+          <option>Bahasa &amp; Umum</option>
+        </select>
+        <button type="submit">Cari koleksi</button>
+      </form>
+      <div class="stats">
+        <span><b>Buku cetak</b>pinjam 7 hari</span>
+        <span><b>Jurnal</b>akses dari kampus</span>
+        <span><b>Tugas akhir</b>baca di tempat</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap katalog" id="katalog">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Katalog koleksi</h2>
+        <span id="jumlah" aria-live="polite"></span>
+      </div>
+      <ul class="daftar" id="daftar"></ul>
+    </div>
+  </div>
+
+  <section id="layanan">
+    <div class="wrap">
+      <h2 class="judul">Layanan perpustakaan</h2>
+      <p class="sub">Semua layanan dibuka untuk mahasiswa, dosen, dan tenaga kependidikan dengan kartu identitas kampus.</p>
+      <div class="layanan">
+        <div><h3>Peminjaman &amp; pengembalian</h3><p>Pinjam buku di meja layanan. Perpanjang lewat petugas selama belum ada antrean.</p></div>
+        <div><h3>Ruang baca</h3><p>Tempat belajar tenang untuk individu dan kelompok kecil, dengan colokan di tiap meja.</p></div>
+        <div><h3>Referensi tugas akhir</h3><p>Baca laporan Tugas Akhir dan skripsi terdahulu sebagai contoh format dan topik.</p></div>
+        <div><h3>Bantuan penelusuran</h3><p>Petugas membantu mencari jurnal dan standar teknik untuk proyekmu.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jam" class="rapat">
+    <div class="wrap dua">
+      <div>
+        <h2 class="judul">Jam layanan</h2>
+        <p class="sub">Sesuaikan jam berikut dengan jadwal resmi perpustakaan.</p>
+        <table class="jam">
+          <thead><tr><th>Hari</th><th>Buka</th></tr></thead>
+          <tbody>
+            <tr><td>Senin – Kamis</td><td>08.00 – 16.00 WIB</td></tr>
+            <tr><td>Jumat</td><td>08.00 – 16.30 WIB, istirahat 11.30 – 13.00</td></tr>
+            <tr><td>Sabtu, Minggu, hari libur</td><td>Tutup</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="sumber">
+        <h2 class="judul">E-resources</h2>
+        <ul class="sumber">
+          <li><a href="#"><b>Repositori institusi</b><span>Tugas akhir, laporan PKL, dan karya dosen.</span></a></li>
+          <li><a href="#"><b>Portal jurnal</b><span>Jurnal nasional dan internasional bidang teknik.</span></a></li>
+          <li><a href="#"><b>Perpustakaan digital nasional</b><span>Pinjam buku digital gratis dengan akun.</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="kontak">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h2>Perpustakaan Polman Babel</h2>
+        <p>Politeknik Manufaktur Negeri Bangka Belitung<br>Kawasan Industri Air Kantung, Sungailiat, Kabupaten Bangka, Kepulauan Bangka Belitung</p>
+      </div>
+      <div>
+        <h2>Hubungi kami</h2>
+        <ul>
+          <li>Surel: perpustakaan@polman-babel.ac.id</li>
+          <li>Situs kampus: polman-babel.ac.id</li>
+        </ul>
+      </div>
+    </div>
+    <p class="hak">&copy; 2026 Perpustakaan Polman Babel. Data katalog di halaman ini adalah contoh.</p>
+  </div>
+</footer>
+
+<script>
+/* Data contoh. Ganti dengan data katalog asli atau hubungkan ke SLiMS / API perpustakaan. */
+const koleksi = [
+  {judul:"Dasar-dasar Teknik Pemesinan",pengarang:"A. Pratama",kat:"Teknik Mesin",tahun:2019,ada:true},
+  {judul:"Pemrograman CNC Milling dan Turning",pengarang:"R. Santoso",kat:"Manufaktur",tahun:2021,ada:true},
+  {judul:"Gambar Teknik Manufaktur",pengarang:"D. Wijaya",kat:"Teknik Mesin",tahun:2018,ada:false},
+  {judul:"Dasar Elektronika Daya",pengarang:"M. Hidayat",kat:"Elektronika",tahun:2020,ada:true},
+  {judul:"Pengantar Mekatronika dan PLC",pengarang:"S. Lestari",kat:"Elektronika",tahun:2022,ada:true},
+  {judul:"Proses Pengecoran Logam",pengarang:"H. Nugroho",kat:"Manufaktur",tahun:2017,ada:false},
+  {judul:"Kalkulus untuk Teknik",pengarang:"T. Kurniawan",kat:"Matematika",tahun:2016,ada:true},
+  {judul:"Metrologi Industri dan Kontrol Kualitas",pengarang:"B. Saputra",kat:"Manufaktur",tahun:2020,ada:true},
+  {judul:"Bahasa Inggris untuk Teknisi",pengarang:"N. Anggraini",kat:"Bahasa & Umum",tahun:2019,ada:true},
+  {judul:"Panduan Menulis Laporan Tugas Akhir",pengarang:"Tim Penyusun",kat:"Bahasa & Umum",tahun:2023,ada:true}
+];
+const daftar=document.getElementById("daftar"),jumlah=document.getElementById("jumlah");
+const q=document.getElementById("q"),kat=document.getElementById("kat");
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function tampil(){
+  const kata=q.value.trim().toLowerCase();
+  const hasil=koleksi.filter(b=>
+    (!kat.value||b.kat===kat.value)&&
+    (!kata||(b.judul+" "+b.pengarang+" "+b.kat).toLowerCase().includes(kata)));
+  jumlah.textContent=hasil.length+" judul ditemukan";
+  daftar.innerHTML=hasil.length?hasil.map(b=>`
+    <li class="buku">
+      <div class="sampul" aria-hidden="true">${esc(b.judul[0])}</div>
+      <div>
+        <h3>${esc(b.judul)}</h3>
+        <p>${esc(b.pengarang)} · ${b.tahun}</p>
+        <p>${esc(b.kat)}</p>
+        <span class="tag ${b.ada?"ada":"pinjam"}">${b.ada?"Tersedia di rak":"Sedang dipinjam"}</span>
+      </div>
+    </li>`).join(""):`<li class="kosong">Tidak ada hasil. Coba kata kunci lain atau pilih Semua kategori.</li>`;
+}
+document.getElementById("form-cari").addEventListener("submit",e=>{e.preventDefault();tampil();document.getElementById("katalog").scrollIntoView({behavior:"smooth"})});
+q.addEventListener("input",tampil);kat.addEventListener("change",tampil);
+tampil();
+</script>
+</body>
+</html>
